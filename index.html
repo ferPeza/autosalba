@@ -72,13 +72,13 @@ label{font-size:.8rem;color:var(--mu);display:block}
 .row .t{flex:1;min-width:150px}
 .row button{padding:6px 10px;font-size:.85rem}
 .note{font-size:.85rem;color:var(--mu)}
-.ubi{margin-top:30px}.ubi .ui{display:grid;grid-template-columns:1fr 1.4fr;gap:14px}.ubi .uc{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;color:var(--mu);font-size:.95rem}.ubi .uc b{display:block;color:var(--tx);margin-top:10px}.ubi .uc b:first-child{margin-top:0}.ubi .uc a.btn{display:inline-block;margin-top:14px;text-decoration:none}.ubi iframe{width:100%;height:100%;min-height:300px;border:1px solid var(--bd);border-radius:12px}@media(max-width:700px){.ubi .ui{grid-template-columns:1fr}}
+.ubi{margin-top:30px}.ubi .ui{display:grid;grid-template-columns:1fr 1.4fr;gap:14px}.ubi .uc{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;color:var(--mu);font-size:.95rem}.ubi .uc b{display:block;color:var(--tx);margin-top:10px}.ubi .uc b:first-child{margin-top:0}.ubi .uc a.btn{display:inline-block;margin-top:14px;text-decoration:none}.ubi .mp{position:relative;min-height:300px}.ubi .mpl{position:absolute;inset:0;z-index:2;cursor:pointer}.ubi iframe{width:100%;height:100%;min-height:300px;border:1px solid var(--bd);border-radius:12px}@media(max-width:700px){.ubi .ui{grid-template-columns:1fr}}
 footer{text-align:center;color:var(--mu);font-size:.8rem;padding:24px}
 .hero{background:linear-gradient(135deg,var(--hd),#7a0c14);color:#fff;border-radius:14px;padding:28px 22px;margin-bottom:14px}
 .hero h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.6rem)}.hero p{margin:0;opacity:.85}
 .perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px}
 .perks div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;color:var(--mu);font-size:.9rem}.perks b{display:block;color:var(--tx);font-size:1.05rem;margin-bottom:4px}
-footer{background:var(--hd);color:#ffffffb0;margin-top:30px}
+footer{background:none;color:#1a2f6e;margin-top:30px}
 .fw{max-width:1100px;margin:0 auto 14px;display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;text-align:left}.fw b{display:block;color:#fff}
 .cath{display:flex;align-items:center;justify-content:space-between;margin:26px 0 10px}
 .cath h3{margin:0;font-size:1.5rem}.cath h3 small{color:var(--ac);font-size:.95rem;font-weight:400;margin-left:8px}
@@ -204,14 +204,14 @@ html.adm #intro{display:none}
   <h3 class="sec">Nuestros autos</h3>
   <div class="grid" id="grid"></div>
   <div class="perks"><div><b>🛡️ Autos revisados</b>Cada unidad pasa por una revisión mecánica antes de venderse.</div><div><b>🤝 Asesoría personal</b>Te acompañamos en todo el proceso de compra.</div><div><b>💰 Mejor precio</b>Promociones y financiamiento a tu medida.</div></div>
-  <div class="ubi" id="ubicacion"><h3 class="sec">Ubicación</h3><div class="ui"><div class="uc"><b>📍 Dirección</b>Soriana Híper Pape, Monclova, Coahuila<b>🕘 Horario</b>Lunes a viernes 9:00 a 19:00 · Sábado 9:00 a 14:00<b>📞 Teléfono</b>000 000 0000<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=26.8895949%2C-101.4239008">Cómo llegar</a></div><iframe title="Mapa Autos Alba" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=26.8895949%2C-101.4239008&output=embed"></iframe></div></div>
+  <div class="ubi" id="ubicacion"><h3 class="sec">Ubicación</h3><div class="ui"><div class="uc"><b>📍 Dirección</b>Soriana Híper Pape, Monclova, Coahuila<b>🕘 Horario</b>Lunes a viernes 9:00 a 19:00 · Sábado 9:00 a 14:00<b>📞 Teléfono</b>000 000 0000</div><div class="mp"><iframe title="Mapa Autos Alba" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=26.8895949%2C-101.4239008&output=embed"></iframe><a class="mpl" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=26.8895949%2C-101.4239008" aria-label="Abrir en Google Maps"></a></div></div></div>
  </section>
  <section id="vAdmin" style="display:none">
   <div class="tabs"><button data-t="autos" class="on">Autos</button><button data-t="promos">Promociones</button><button data-t="ajustes">Ajustes</button></div>
   <div id="tAutos"></div><div id="tPromos" style="display:none"></div><div id="tAjustes" style="display:none"></div>
  </section>
 </main>
-<footer>© Autos Alba · Todos los derechos reservados · <a href="#ubicacion" style="color:inherit">Ubicación</a><a href="#" id="bLogin" style="display:none"></a></footer>
+<footer>© Autos Alba · Todos los derechos reservados</footer>
 <div class="modal" id="modal"><div class="mb" id="mb"></div></div>
 <script>
 "use strict";
